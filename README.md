@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# سیستم تولید پروپوزال
 
-## Getting Started
+سیستم تولید و مدیریت پروپوزال‌های حرفه‌ای با قالب آماج
 
-First, run the development server:
+## ویژگی‌ها
 
+- ✅ فرم ساختاریافته برای ورود اطلاعات پروژه
+- ✅ ویرایشگر پیشرفته با پیش‌نمایش زنده
+- ✅ خروجی PDF با کیفیت بالا و صفحه‌بندی مناسب
+- ✅ طراحی مطابق با سیستم طراحی آماج (رنگ‌های نارنجی و قهوه‌ای)
+- ✅ پشتیبانی کامل از فارسی (RTL)
+
+## تکنولوژی‌ها
+
+- Next.js 14 (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS
+- Shadcn/ui
+- React Hook Form + Zod
+- @react-pdf/renderer (برای تولید PDF)
+- Zustand (مدیریت state)
+
+## نصب و راه‌اندازی
+
+1. نصب وابستگی‌ها:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. اجرای محیط توسعه:
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. باز کردن در مرورگر:
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ساخت برای تولید
 
-## Learn More
+```bash
+npm run build
+npm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## استفاده
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. از صفحه اصلی، "ایجاد پروپوزال جدید" را انتخاب کنید
+2. اطلاعات پروژه را در فرم وارد کنید
+3. پس از تکمیل فرم، به ویرایشگر هدایت می‌شوید
+4. در ویرایشگر می‌توانید پیش‌نمایش را مشاهده و در صورت نیاز ویرایش کنید
+5. برای دانلود PDF، دکمه "دانلود PDF" را کلیک کنید
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## ساختار پروژه
 
-## Deploy on Vercel
+```
+proposal-generator/
+├── app/                    # صفحات Next.js
+│   ├── page.tsx           # صفحه اصلی
+│   ├── form/              # صفحه فرم
+│   └── editor/            # صفحه ویرایشگر
+├── components/            # کامپوننت‌های React
+│   ├── form/              # کامپوننت‌های فرم
+│   ├── editor/            # کامپوننت‌های ویرایشگر
+│   └── pdf/               # کامپوننت‌های PDF
+├── lib/                   # توابع و ابزارها
+│   ├── schemas/           # Schemaهای Zod
+│   ├── templates/         # موتور قالب
+│   ├── pdf/               # استایل‌ها و تنظیمات PDF
+│   └── store/             # Zustand store
+└── types/                 # تعاریف TypeScript
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## نکات مهم
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- داده‌های پروپوزال در localStorage ذخیره می‌شوند
+- برای استفاده از فونت Vazir در PDF، نیاز به ثبت فونت است (راهنما در `lib/pdf/fonts.ts`)
+- PDF با صفحه‌بندی مناسب تولید می‌شود و محتوا به صورت طبیعی در صفحات جریان دارد
+# proposal-generator
