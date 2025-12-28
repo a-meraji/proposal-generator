@@ -1,0 +1,176 @@
+import { StyleSheet } from "@react-pdf/renderer";
+
+// Design system colors
+export const colors = {
+  iconic: "#ffa620",
+  iconicHover: "#ff8800",
+  iconic2: "#422800",
+  brownText: "#462d22",
+  lightPeach: "#FFF6E8",
+  peachCard: "#ffeede",
+  textLight: "#ffdebe",
+  white: "#ffffff",
+  border: "#e5e7eb",
+};
+
+export const styles = StyleSheet.create({
+  page: {
+    padding: 40,
+    backgroundColor: colors.lightPeach,
+    fontFamily: "Vazir", // Vazir font for Persian/Farsi text (registered dynamically)
+    fontSize: 10,
+    lineHeight: 1.7,
+    color: colors.brownText,
+  },
+  title: {
+    fontSize: 24,
+    fontWeight: "bold",
+    color: colors.iconic,
+    textAlign: "center",
+    marginBottom: 20,
+    paddingBottom: 15,
+    borderBottomWidth: 3,
+    borderBottomColor: colors.iconic,
+    direction: "rtl",
+  },
+  section: {
+    marginBottom: 40,
+    padding: 25,
+    backgroundColor: colors.white,
+    borderRadius: 4,
+    borderWidth: 1,
+    borderColor: colors.iconic2,
+    // Simulate brutalist shadow with borders
+    borderStyle: "solid",
+  },
+  sectionTitle: {
+    fontSize: 18,
+    fontWeight: "bold",
+    color: colors.iconic,
+    marginBottom: 15,
+    paddingRight: 10,
+    borderRightWidth: 4,
+    borderRightColor: colors.iconic,
+    borderRightStyle: "solid",
+    textAlign: "right",
+    direction: "rtl",
+  },
+  paragraph: {
+    marginBottom: 10,
+    textAlign: "right",
+    fontSize: 10,
+    color: colors.brownText,
+    direction: "rtl",
+  },
+  descriptionText: {
+    marginBottom: 5,
+    textAlign: "right",
+    fontSize: 10,
+    color: colors.brownText,
+    lineHeight: 1.7,
+    direction: "rtl",
+  },
+  list: {
+    marginBottom: 15,
+    paddingRight: 20,
+  },
+  listItem: {
+    marginBottom: 8,
+    fontSize: 10,
+    color: colors.brownText,
+    paddingRight: 15,
+    textAlign: "right",
+    direction: "rtl",
+  },
+  highlightBox: {
+    backgroundColor: colors.peachCard,
+    borderWidth: 1,
+    borderColor: colors.iconic2,
+    borderRadius: 4,
+    padding: 15,
+    marginBottom: 15,
+  },
+  highlightBoxTitle: {
+    fontSize: 12,
+    fontWeight: "bold",
+    color: colors.iconic,
+    marginBottom: 10,
+    textAlign: "right",
+    direction: "rtl",
+  },
+  table: {
+    width: "100%",
+    marginBottom: 20,
+    borderWidth: 2,
+    borderColor: colors.iconic2,
+    borderStyle: "solid",
+  },
+  tableHeader: {
+    backgroundColor: colors.iconic,
+    color: colors.white,
+    fontWeight: "bold",
+  },
+  tableHeaderCell: {
+    padding: 8,
+    borderWidth: 1,
+    borderColor: colors.iconic2,
+    textAlign: "center",
+    fontSize: 9,
+    fontWeight: "bold",
+    color: colors.white,
+    direction: "rtl",
+  },
+  tableRow: {
+    flexDirection: "row-reverse", // RTL: reverse row direction
+  },
+  tableRowEven: {
+    backgroundColor: colors.lightPeach,
+  },
+  tableRowOdd: {
+    backgroundColor: colors.white,
+  },
+  tableCell: {
+    padding: 6,
+    borderWidth: 1,
+    borderColor: colors.border,
+    fontSize: 9,
+    color: colors.brownText,
+    flex: 1,
+    textAlign: "right",
+    direction: "rtl",
+  },
+  footer: {
+    marginTop: 40,
+    paddingTop: 20,
+    borderTopWidth: 2,
+    borderTopColor: colors.iconic,
+    textAlign: "center",
+    fontSize: 9,
+    color: colors.brownText,
+    direction: "rtl",
+  },
+  footerLink: {
+    backgroundColor: colors.iconic,
+    color: colors.white,
+    padding: 8,
+    borderRadius: 4,
+    fontWeight: "bold",
+    marginTop: 10,
+    textAlign: "center",
+  },
+  bold: {
+    fontWeight: "bold",
+  },
+  center: {
+    textAlign: "center",
+  },
+  totalAmount: {
+    fontSize: 14,
+    fontWeight: "bold",
+    color: colors.iconic,
+    textAlign: "center",
+    marginBottom: 20,
+    direction: "rtl",
+  },
+});
+
